@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-11T18:04:20.066177+00:00",
+  "service": "EMBL-EBI NCBI BLAST REST API",
+  "job_id": "ncbiblast-R20261211-180409-0120-12789552-p1m",
+  "query_file": "data\\query_hbb.fasta",
+  "parameters": {
+    "program": "blastp",
+    "stype": "protein",
+    "database": "uniprotkb_swissprot",
+    "matrix": "BLOSUM62",
+    "evalue_threshold": "1e-5",
+    "max_hits": 100
+  },
+  "result_metadata": {
+    "program": "blastp",
+    "version": "BLASTP 2.16.0+",
+    "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniprotkb_swissprot&quot; -query ncbiblast-R20261211-180409-0120-12789552-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261211-180409-0120-12789552-p1m.archive -matrix BLOSUM62 -max_target_seqs 100 -evalue 1e-5 -seg no -comp_based_stats F",
+    "database": [
+      {
+        "name": "uniprotkb_swissprot",
+        "stype": "protein",
+        "created": "2026-11-02T10:05:00+00:00"
+      }
+    ],
+    "query_def": "NP_000509.1 hemoglobin subunit beta [Homo sapiens]",
+    "query_len": 147
+  }
+}
